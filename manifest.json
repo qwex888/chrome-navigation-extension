@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "个人导航新标签页",
+  "version": "1.0.0",
+  "description": "将你喜欢的任何网站设置为Chrome新标签页，支持自定义配置",
+  "icons": {
+    "16": "panel.png",
+    "48": "panel.png",
+    "128": "panel.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [],
+  "web_accessible_resources": [
+    {
+      "resources": ["config.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
+
