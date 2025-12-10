@@ -51,6 +51,7 @@ const CONFIG = {
 chrome-sunpanel-extension/
 ├── manifest.json          # Chrome 扩展配置文件
 ├── newtab.html           # 新标签页 HTML 文件
+├── newtab.js             # 新标签页脚本文件
 ├── panel.png             # 扩展图标
 ├── config.example.js     # 配置文件示例（提交到 Git）
 ├── config.js             # 实际配置文件（不提交，包含个人信息）
